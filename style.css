@@ -1,0 +1,138 @@
+:root{
+    --bg-color: #0b0f1e;
+    --text-color: #c5cbed;
+    --bg-light: #0f1720;
+    --accent-color: #00ffff;
+    --operator-color: #ff9500;
+    --special-color: #ff3b30;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+body{
+    background: #1a1a1a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px;
+}
+
+.calccontainer{
+    background: rosybrown;
+    width: 420px;
+    height: 650px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.display{
+    background: var(--bg-light);
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid var(--text-color);
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 2rem;
+}
+
+.display h1{
+    white-space: nowrap;
+    text-align: right;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+}
+
+.btncontainer{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+}
+
+.btnRow{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    flex: 1;
+}
+
+.snRow{
+    height: 50px;
+}
+
+.snRow > button:nth-child(1),
+.snRow > button:nth-child(2){
+    background: #fff;
+    color: var(--bg-color);
+}
+
+.btnRow .btn.redd {
+    background-color: var(--special-color);
+    color: white;            
+    font-weight: bold;         
+    font-size: 1.4rem;        
+}
+
+
+
+
+.btn{
+    background: var(--bg-color);
+    color: var(--text-color);
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    font-size: 1.5rem;
+    transition: all 0.2s ease;
+     width: 100%;
+    height: 100%;  
+}
+
+
+.btn:hover{
+    opacity: 0.85;
+    transform: scale(1.05);
+}
+
+
+.btnRow > button:nth-child(4), 
+.btnRow:last-child > button:nth-child(4){
+    background: var(--operator-color);
+    color: #fff;
+}
+
+
+.snRow > button:nth-child(4) {
+    background: var(--special-color);
+    color: #fff;
+}
+
+
+.btnRow:last-child{
+    height: 60px;
+}
+
+
+.btn p{
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+.sciRow .btn {
+    background: #ff9500;  /* orange */
+    color: white;
+    font-size: 1rem;
+}
